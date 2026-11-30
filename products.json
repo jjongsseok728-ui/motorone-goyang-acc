@@ -18,7 +18,7 @@
     {
         "part":  "MQALKRB81201151",
         "name":  "Car Air Freshener_Sea Breeze",
-        "qty":  3,
+        "qty":  2,
         "price":  9900,
         "category":  "방향제",
         "image":  "images/MQALKRB81201151.png"
@@ -2184,14 +2184,6 @@
         "image":  "images/MQALKRBN9785601.png"
     },
     {
-        "part":  "MQALKRBN9785701",
-        "name":  "WHEELED BOSTON BAG WH",
-        "qty":  1,
-        "price":  368500,
-        "category":  "골프",
-        "image":  "images/MQALKRBN9785701.png"
-    },
-    {
         "part":  "MB6 6 95 6786",
         "name":  "ROLL UP TROLLEY BAG",
         "qty":  1,
@@ -2334,14 +2326,6 @@
         "price":  134200,
         "category":  "방향제",
         "image":  "images/MA000-899-67-00.png"
-    },
-    {
-        "part":  "MQALKRBU2640901",
-        "name":  "CL LITE CART BAG WH",
-        "qty":  1,
-        "price":  382800,
-        "category":  "골프",
-        "image":  "images/MQALKRBU2640901.png"
     },
     {
         "part":  "MA000 899 56 00",
