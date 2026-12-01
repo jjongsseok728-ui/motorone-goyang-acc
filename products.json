@@ -1104,14 +1104,6 @@
         "image":  "images/MB6-6-95-9654.png"
     },
     {
-        "part":  "MB6 6 95 9924",
-        "name":  "KEY COVER CARBON",
-        "qty":  1,
-        "price":  111100,
-        "category":  "키링",
-        "image":  "images/MB6-6-95-9924.png"
-    },
-    {
         "part":  "MB6 6 95 9376",
         "name":  "KEY RINGS",
         "qty":  1,
@@ -1962,7 +1954,7 @@
     {
         "part":  "MQALKRBN8700301",
         "name":  "Premium Classic Boston_BK",
-        "qty":  2,
+        "qty":  1,
         "price":  250000,
         "category":  "가방",
         "image":  "images/MQALKRBN8700301.png"
