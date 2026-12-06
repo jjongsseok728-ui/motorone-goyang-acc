@@ -50,7 +50,7 @@
     {
         "part":  "MB6 6 04 3351",
         "name":  "BALLPOINT PEN RED",
-        "qty":  4,
+        "qty":  3,
         "price":  14300,
         "category":  "볼펜",
         "image":  "images/MB6-6-04-3351.png"
@@ -120,17 +120,9 @@
         "image":  "images/MB6-6-95-3741.png"
     },
     {
-        "part":  "MQALKRB81201142",
-        "name":  "Bear Keyring_Mint",
-        "qty":  2,
-        "price":  19800,
-        "category":  "키링",
-        "image":  "images/MQALKRB81201142.png"
-    },
-    {
         "part":  "MQALKRB81201143",
         "name":  "Bear Keyring_Pink",
-        "qty":  7,
+        "qty":  5,
         "price":  19800,
         "category":  "키링",
         "image":  "images/MQALKRB81201143.png"
@@ -992,14 +984,6 @@
         "image":  "images/MB6-6-45-0361.png"
     },
     {
-        "part":  "MQALKRBM1919801",
-        "name":  "M EAR WARM CAP BK",
-        "qty":  2,
-        "price":  75900,
-        "category":  "모자",
-        "image":  "images/MQALKRBM1919801.png"
-    },
-    {
         "part":  "MQALKRBM1920501",
         "name":  "W WINTER BACKET HAT NY",
         "qty":  2,
@@ -1362,7 +1346,7 @@
     {
         "part":  "MB6 6 95 8979",
         "name":  "FOLDING CHAIR",
-        "qty":  3,
+        "qty":  1,
         "price":  139700,
         "category":  "캠핑",
         "image":  "images/MB6-6-95-8979.png"
