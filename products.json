@@ -298,7 +298,7 @@
     {
         "part":  "MQALKRB81201190",
         "name":  "KEY CASE GEN 6 WHITE",
-        "qty":  2,
+        "qty":  1,
         "price":  33000,
         "category":  "키링",
         "image":  "images/MQALKRB81201190.png"
@@ -384,14 +384,6 @@
         "image":  "images/MQALKRBN9782401.png"
     },
     {
-        "part":  "MB6 6 95 3358",
-        "name":  "MUG",
-        "qty":  1,
-        "price":  47300,
-        "category":  "텀블러",
-        "image":  "images/MB6-6-95-3358.png"
-    },
-    {
         "part":  "MB6 6 95 2989",
         "name":  "SHOPPER",
         "qty":  11,
@@ -410,7 +402,7 @@
     {
         "part":  "MB6 6 95 9414",
         "name":  "SHOPPING BAG",
-        "qty":  3,
+        "qty":  2,
         "price":  42900,
         "category":  "가방",
         "image":  "images/MB6-6-95-9414.png"
@@ -984,6 +976,14 @@
         "image":  "images/MB6-6-45-0361.png"
     },
     {
+        "part":  "MQALKRBM1919801",
+        "name":  "M EAR WARM CAP BK",
+        "qty":  1,
+        "price":  75900,
+        "category":  "모자",
+        "image":  "images/MQALKRBM1919801.png"
+    },
+    {
         "part":  "MQALKRBM1920501",
         "name":  "W WINTER BACKET HAT NY",
         "qty":  2,
@@ -1002,7 +1002,7 @@
     {
         "part":  "MQALKRB81201163",
         "name":  "CAMPING TABLE",
-        "qty":  6,
+        "qty":  5,
         "price":  77000,
         "category":  "캠핑",
         "image":  "images/MQALKRB81201163.png"
@@ -1926,14 +1926,6 @@
         "price":  239000,
         "category":  "옷",
         "image":  "images/MNBN9423-112.png"
-    },
-    {
-        "part":  "MQALKRBN8700301",
-        "name":  "Premium Classic Boston_BK",
-        "qty":  1,
-        "price":  250000,
-        "category":  "가방",
-        "image":  "images/MQALKRBN8700301.png"
     },
     {
         "part":  "MB6 6 95 7495",
