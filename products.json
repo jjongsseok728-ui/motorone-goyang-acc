@@ -402,7 +402,7 @@
     {
         "part":  "MQALKRB81201163",
         "name":  "CAMPING TABLE",
-        "qty":  4,
+        "qty":  3,
         "price":  77000,
         "category":  "캠핑",
         "image":  "images/MQALKRB81201163.png"
@@ -690,7 +690,7 @@
     {
         "part":  "MA167 899 22 00/28",
         "name":  "FLACON",
-        "qty":  3,
+        "qty":  2,
         "price":  177100,
         "category":  "방향제",
         "image":  "images/MA167-899-22-00-28.png"
@@ -754,7 +754,7 @@
     {
         "part":  "MB6 6 95 8979",
         "name":  "FOLDING CHAIR",
-        "qty":  1,
+        "qty":  2,
         "price":  139700,
         "category":  "캠핑",
         "image":  "images/MB6-6-95-8979.png"
@@ -898,7 +898,7 @@
     {
         "part":  "MQALKRB81201193",
         "name":  "KEY CASE GEN 6 GREEN",
-        "qty":  4,
+        "qty":  3,
         "price":  33000,
         "category":  "키링",
         "image":  "images/MQALKRB81201193.png"
@@ -1770,7 +1770,7 @@
     {
         "part":  "MB6 6 95 2989",
         "name":  "SHOPPER",
-        "qty":  5,
+        "qty":  4,
         "price":  42900,
         "category":  "가방",
         "image":  "images/MB6-6-95-2989.png"
@@ -2120,14 +2120,6 @@
         "image":  "images/MQALKRBM1920501.png"
     },
     {
-        "part":  "MQALKRBM2069901",
-        "name":  "W WINTER WARM HAT BK",
-        "qty":  1,
-        "price":  70400,
-        "category":  "모자",
-        "image":  "images/MQALKRBM2069901.png"
-    },
-    {
         "part":  "MNBV9463 079",
         "name":  "W/Basic Skort_BL, M",
         "qty":  1,
@@ -2378,7 +2370,7 @@
     {
         "part":  "MQALKRBN9785601",
         "name":  "WHEELED BOSTON BAG BG",
-        "qty":  1,
+        "qty":  2,
         "price":  368500,
         "category":  "골프",
         "image":  "images/MQALKRBN9785601.png"
