@@ -330,7 +330,7 @@
     {
         "part":  "MQALKRB82962401",
         "name":  "MINI TRAVEL BAG 2026 WHITE",
-        "qty":  7,
+        "qty":  6,
         "price":  47300,
         "category":  "가방",
         "image":  "images/MQALKRB82962401.png"
@@ -1378,7 +1378,7 @@
     {
         "part":  "MQALKRB81201163",
         "name":  "CAMPING TABLE",
-        "qty":  2,
+        "qty":  7,
         "price":  77000,
         "category":  "캠핑",
         "image":  "images/MQALKRB81201163.png"
@@ -1458,7 +1458,7 @@
     {
         "part":  "MQALKRB81201170",
         "name":  "STEEL TUMBLER BK",
-        "qty":  5,
+        "qty":  4,
         "price":  19800,
         "category":  "텀블러",
         "image":  "images/MQALKRB81201170.png"
@@ -1626,7 +1626,7 @@
     {
         "part":  "MQALKRC26KCNVG8",
         "name":  "2026 KEYCASE NV GEN8",
-        "qty":  9,
+        "qty":  8,
         "price":  30800,
         "category":  "키링",
         "image":  "images/MQALKRC26KCNVG8.png"
