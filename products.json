@@ -770,7 +770,7 @@
     {
         "part":  "MB6 6 95 3307",
         "name":  "KEY RING",
-        "qty":  2,
+        "qty":  1,
         "price":  64900,
         "category":  "키링",
         "image":  "images/MB6-6-95-3307.png"
@@ -2314,7 +2314,7 @@
     {
         "part":  "MA000 899 64 00",
         "name":  "FLACON",
-        "qty":  2,
+        "qty":  1,
         "price":  134200,
         "category":  "방향제",
         "image":  "images/MA000-899-64-00.png"
