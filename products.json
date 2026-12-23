@@ -40,14 +40,6 @@
         "image":  "images/MQALKRB81201177.png"
     },
     {
-        "part":  "MQALKRB81201176",
-        "name":  "KEY CASE GEN 8 WHITE",
-        "qty":  1,
-        "price":  33000,
-        "category":  "키링",
-        "image":  "images/MQALKRB81201176.png"
-    },
-    {
         "part":  "MA118 820 21 00",
         "name":  "ELECTRICAL WIRING HARNESS",
         "qty":  1,
@@ -370,7 +362,7 @@
     {
         "part":  "MB6 6 95 9213",
         "name":  "SHOPPER",
-        "qty":  3,
+        "qty":  2,
         "price":  89100,
         "category":  "가방",
         "image":  "images/MB6-6-95-9213.png"
@@ -1370,7 +1362,7 @@
     {
         "part":  "MQALKRB81201186",
         "name":  "CAMPING CUP 4P",
-        "qty":  3,
+        "qty":  2,
         "price":  19800,
         "category":  "캠핑",
         "image":  "images/MQALKRB81201186.png"
@@ -1602,7 +1594,7 @@
     {
         "part":  "MQALKRC26KCMTG6",
         "name":  "2026 KEYCASE MT GEN6",
-        "qty":  5,
+        "qty":  4,
         "price":  30800,
         "category":  "키링",
         "image":  "images/MQALKRC26KCMTG6.png"
