@@ -218,7 +218,7 @@
     {
         "part":  "MQALKRB81201192",
         "name":  "KEY CASE GEN 6 BLUE",
-        "qty":  4,
+        "qty":  3,
         "price":  33000,
         "category":  "키링",
         "image":  "images/MQALKRB81201192.png"
@@ -322,7 +322,7 @@
     {
         "part":  "MQALKRB82962401",
         "name":  "MINI TRAVEL BAG 2026 WHITE",
-        "qty":  6,
+        "qty":  7,
         "price":  47300,
         "category":  "가방",
         "image":  "images/MQALKRB82962401.png"
@@ -864,14 +864,6 @@
         "image":  "images/MQALKRBM1919901.png"
     },
     {
-        "part":  "MNBN9432 601",
-        "name":  "M/EAR WARMER CAP_BK",
-        "qty":  1,
-        "price":  72000,
-        "category":  "모자",
-        "image":  "images/MNBN9432-601.png"
-    },
-    {
         "part":  "MNBN9432 701",
         "name":  "M/EAR WARMER CAP_GY",
         "qty":  1,
@@ -1370,7 +1362,7 @@
     {
         "part":  "MQALKRB81201163",
         "name":  "CAMPING TABLE",
-        "qty":  7,
+        "qty":  6,
         "price":  77000,
         "category":  "캠핑",
         "image":  "images/MQALKRB81201163.png"
@@ -2414,5 +2406,45 @@
         "price":  129800,
         "category":  "향수",
         "image":  "images/MQALKRB81202049.png"
+    },
+    {
+        "part":  "MQALKRC26MESHWH",
+        "name":  "2026 MESH BAG WH",
+        "qty":  2,
+        "price":  18700,
+        "category":  "가방",
+        "image":  "images/MQALKRC26MESHWH.png"
+    },
+    {
+        "part":  "MQALKRC26MESHBK",
+        "name":  "2026 MESH BAG BK",
+        "qty":  2,
+        "price":  18700,
+        "category":  "가방",
+        "image":  "images/MQALKRC26MESHBK.png"
+    },
+    {
+        "part":  "MQALKRC26BEARPK",
+        "name":  "2026 BEAR KEYRING PK",
+        "qty":  20,
+        "price":  24200,
+        "category":  "가방",
+        "image":  "images/MQALKRC26BEARPK.png"
+    },
+    {
+        "part":  "MQALKRC26BEARBR",
+        "name":  "2026 BEAR KEYRING BR",
+        "qty":  20,
+        "price":  24200,
+        "category":  "가방",
+        "image":  "images/MQALKRC26BEARBR.png"
+    },
+    {
+        "part":  "MQALKRC26BEARMT",
+        "name":  "2026 BEAR KEYRING MT",
+        "qty":  20,
+        "price":  24200,
+        "category":  "가방",
+        "image":  "images/MQALKRC26BEARMT.png"
     }
 ]
