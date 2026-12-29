@@ -1194,7 +1194,7 @@
     {
         "part":  "MQALKRB81201181",
         "name":  "TROLLEY BAG",
-        "qty":  6,
+        "qty":  5,
         "price":  84700,
         "category":  "가방",
         "image":  "images/MQALKRB81201181.png"
@@ -2428,7 +2428,7 @@
         "name":  "2026 BEAR KEYRING PK",
         "qty":  20,
         "price":  24200,
-        "category":  "가방",
+        "category":  "키링",
         "image":  "images/MQALKRC26BEARPK.png"
     },
     {
@@ -2436,7 +2436,7 @@
         "name":  "2026 BEAR KEYRING BR",
         "qty":  20,
         "price":  24200,
-        "category":  "가방",
+        "category":  "키링",
         "image":  "images/MQALKRC26BEARBR.png"
     },
     {
@@ -2444,7 +2444,7 @@
         "name":  "2026 BEAR KEYRING MT",
         "qty":  20,
         "price":  24200,
-        "category":  "가방",
+        "category":  "키링",
         "image":  "images/MQALKRC26BEARMT.png"
     }
 ]
