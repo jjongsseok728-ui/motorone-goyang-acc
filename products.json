@@ -658,7 +658,7 @@
     {
         "part":  "MQALKRB81201143",
         "name":  "Bear Keyring_Pink",
-        "qty":  5,
+        "qty":  2,
         "price":  19800,
         "category":  "키링",
         "image":  "images/MQALKRB81201143.png"
@@ -814,14 +814,6 @@
         "price":  134200,
         "category":  "키링",
         "image":  "images/MB6-6-95-3338.png"
-    },
-    {
-        "part":  "MB6 6 95 3744",
-        "name":  "KEY RINGS",
-        "qty":  1,
-        "price":  165000,
-        "category":  "키링",
-        "image":  "images/MB6-6-95-3744.png"
     },
     {
         "part":  "MB6 6 95 9376",
@@ -1362,7 +1354,7 @@
     {
         "part":  "MQALKRB81201163",
         "name":  "CAMPING TABLE",
-        "qty":  6,
+        "qty":  5,
         "price":  77000,
         "category":  "캠핑",
         "image":  "images/MQALKRB81201163.png"
@@ -1634,7 +1626,7 @@
     {
         "part":  "MQALKRC26KCPKG6",
         "name":  "2026 KEYCASE PK GEN6",
-        "qty":  5,
+        "qty":  4,
         "price":  30800,
         "category":  "키링",
         "image":  "images/MQALKRC26KCPKG6.png"
@@ -2426,7 +2418,7 @@
     {
         "part":  "MQALKRC26BEARPK",
         "name":  "2026 BEAR KEYRING PK",
-        "qty":  20,
+        "qty":  19,
         "price":  24200,
         "category":  "키링",
         "image":  "images/MQALKRC26BEARPK.png"
